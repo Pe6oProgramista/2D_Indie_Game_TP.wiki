@@ -1,5 +1,5 @@
 # Controlls
-## Plater movement
+## Player movement
 1. A-key (Left Arrow) - Running to the left
 2. D-key (Right Arrow) - Running to the right..
 3. Space - Jump(double jump)
