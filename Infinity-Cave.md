@@ -1,5 +1,3 @@
-# Infinity Cave
-
 ## Subject
 A game built through Unity.
 
@@ -23,7 +21,9 @@ After clicking the game icon, the main menu appears, there are level selection, 
 
 ## Game controller
 The keys that control the character are the following: the left and right arrows(or A-key and D-key) are the respective direction of movement, the spacebar is for jumps, and the W key is a hook that engages on a specific surface. When you pull the hook while holding the spacebar you are pulling up. As long as you are caught with your hook you can also move with the arrows(or A and D). With click on Shift-key the player can dashing very fast.
-## Music - The game has different melodies and it makes you feel like you are there and it makes you relax and enjoy the maximum.
+
+## Music
+The game has different melodies and it makes you feel like you are there and it makes you relax and enjoy the maximum.
 
 ## Strategy
 You have to find the best possible way to pass the level that would guarantee you the best time. But you are faced with bumps that would return you back to the beginning of the level. You have to get to the finish as fast as possible.
